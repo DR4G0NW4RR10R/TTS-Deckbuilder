@@ -11,3 +11,5 @@ For developers:
 - This goes into the Global lua script
 - Set the `MASTER_DECK_GUID` constant to the GUID of the master deck
 - The buildDeck function grabs the object from that GUID and treats it like a deck. It grabs cards from there, so if a card does not exist in the provided master deck, that card will be skipped
+
+No AI was used in the creation of this project
